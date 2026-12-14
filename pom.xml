@@ -63,7 +63,7 @@
     <cdap.version>6.11.7-SNAPSHOT</cdap.version>
     <cdap.plugin.version>2.10.0</cdap.plugin.version>
     <guava.version>33.8.0-jre</guava.version>
-    <hadoop.version>3.3.6</hadoop.version>
+    <hadoop.version>3.4.0</hadoop.version>
     <httpclient.version>4.5.13</httpclient.version>
     <jackson.core.version>2.8.11.1</jackson.core.version>
     <junit.version>4.12</junit.version>
